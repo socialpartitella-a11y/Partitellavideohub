@@ -1,34 +1,26 @@
 [
   {
-    "name": "Savage",
+    "name": "Olimpo",
     "tag": "Our Partner",
-    "claim": "Via Lago Ascianghi, 21 - Latina",
+    "claim": "Via Cesare Beccaria 20 - Latina",
     "ctaText": "VISITA IL SITO",
-    "link": "https://linktr.ee/savage_lt?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaehVM5KM1fU1BwroHMKGmQRmPYVZbPzTLQzjqkBtyPupH0NLDNSCHVgfOwLOg_aem_IL6jlDot_thWt0a7nV5iAw",
-    "logoUrl": "savage.png"
+    "link": "https://www.olimpodellabirra.it/",
+    "logoUrl": "olimpo.png"
   },
   {
-    "name": "Taco Loco",
+    "name": "Michele",
     "tag": "Our Partner",
-    "claim": "via degli Aurunci 20 - Latina",
+    "claim": "via Don Luigi Sturzo 31 - Latina",
     "ctaText": "VISITA IL SITO",
-    "link": "https://tacoloco.food/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeSPEsFVX_S2z1OQYGePvA4iEM7Ae2vrMyddKIQvqsTSsGYu2yGR08NpTiR4A_aem_F8NTemhw5Eb5ov9RZhkHog",
-    "logoUrl": "taco.png"
+    "link": "https://www.pizzeriadamichele-latina.it/",
+    "logoUrl": "michele.png"
   },
   {
-    "name": "Malto e Vite",
+    "name": "Loran",
     "tag": "Our Partner",
-    "claim": "via Caio Giulio Cesare - Latina",
+    "claim": "via Lungomare 2681 - Latina",
     "ctaText": "VISITA IL SITO",
-    "link": "https://www.instagram.com/maltoevite/",
-    "logoUrl": "malto.png"
-  },
-  {
-    "name": "Agri Real Estate",
-    "tag": "Our Partner",
-    "claim": "piazza Paolo VI, 1 - Latina",
-    "ctaText": "VISITA IL SITO",
-    "link": "https://www.agrirealestate.it",
-    "logoUrl": "agri.png"
+    "link": "https://www.facebook.com/punto.loran/?locale=it_IT",
+    "logoUrl": "loran.png"
   }
 ]
