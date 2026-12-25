@@ -7,8 +7,16 @@
     "link": "https://www.olimpodellabirra.it/",
     "logoUrl": "olimpo.png"
   },
+    {
+    "name": "Osservatorio",
+    "tag": "Our Partner",
+    "claim": "via Farini 2 - Latina",
+    "ctaText": "VISITA IL SITO",
+    "link": "https://www.facebook.com/osservatorioperlosportofficial/",
+    "logoUrl": "osse.png"
+  },
   {
-    "name": "Michele",
+    "name": "Michele"
     "tag": "Our Partner",
     "claim": "via Don Luigi Sturzo 31 - Latina",
     "ctaText": "VISITA IL SITO",
