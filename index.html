@@ -207,9 +207,17 @@
                     throw new Error(`Stato HTTP ${videoRes.status}`);
                 }
 
-                const list = await videoRes.json();
-                allVideos = list.map(item => parseVideoItem(item));
-                renderVideos(allVideos);
+               const list = await videoRes.json();
+allVideos = list.map(item => parseVideoItem(item));
+
+// Ordina sempre dal Match 1 in su
+allVideos.sort((a, b) => {
+    const numA = parseInt((a.matchLabel || '').replace(/\D/g, ''), 10) || 0;
+    const numB = parseInt((b.matchLabel || '').replace(/\D/g, ''), 10) || 0;
+    return numA - numB;
+});
+
+renderVideos(allVideos);
 
             } catch (err) {
                 console.error("Errore recupero video:", err);
