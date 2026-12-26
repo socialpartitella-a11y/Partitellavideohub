@@ -225,7 +225,7 @@
         function parseVideoItem(item) {
             const rawFileName = item.filename;
             const cleanName = item.title;
-            let teamA = "", teamB = "", matchLabel = "", phase = "Partita";
+            let matchLabel = "", teamA = "", teamB = "", phase = "Partita";
 
             if (cleanName.includes(" vs ")) {
                 const parts = cleanName.split(" vs ");
