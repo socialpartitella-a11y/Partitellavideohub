@@ -1,74 +1,74 @@
 [
-    {
+  {
     "title": "Match 8 - FC AEROFAGICI vs CIAMBELLONI - Amichevole",
     "filename": "Match 8 - FC AEROFAGICI vs CIAMBELLONI - Amichevole.mp4",
-    "teamA": "FC AEROFAGICI",
+    "teamA": "Match 8 - FC AEROFAGICI",
     "teamB": "CIAMBELLONI",
-    "matchLabel": "Match 8",
-    "phase": "Amichevole",
+    "matchLabel": "Amichevole",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%208%20-%20FC%20AEROFAGICI%20vs%20CIAMBELLONI%20-%20Amichevole.mp4"
   },
   {
     "title": "Match 7 - NSQ vs ANGELS OF APRILIA - Finale",
     "filename": "Match 7 - NSQ vs ANGELS OF APRILIA - Finale.mp4",
-    "teamA": "NSQ",
+    "teamA": "Match 7 - NSQ",
     "teamB": "ANGELS OF APRILIA",
-    "matchLabel": "Match 7",
-    "phase": "Finale",
+    "matchLabel": "Finale",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%207%20-%20NSQ%20vs%20ANGELS%20OF%20APRILIA%20-%20Finale.mp4"
   },
-      {
+  {
     "title": "Match 6 - CIAMBELLONI vs NSQ - Campionato",
     "filename": "Match 6 - CIAMBELLONI vs NSQ - Campionato.mp4",
-    "teamA": "CIAMBELLONI",
+    "teamA": "Match 6 - CIAMBELLONI",
     "teamB": "NSQ",
-    "matchLabel": "Match 6",
-    "phase": "Campionato",
+    "matchLabel": "Campionato",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%206%20-%20CIAMBELLONI%20vs%20NSQ%20-%20Campionato.mp4"
   },
-      {
+  {
     "title": "Match 5 - FC AEROFAGICI vs ANGELS OF APRILIA - Campionato",
     "filename": "Match 5 - FC AEROFAGICI vs ANGELS OF APRILIA - Campionato.mp4",
-    "teamA": "FC AEROFAGICI",
+    "teamA": "Match 5 - FC AEROFAGICI",
     "teamB": "ANGELS OF APRILIA",
-    "matchLabel": "Match 5",
-    "phase": "Campionato",
+    "matchLabel": "Campionato",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%205%20-%20FC%20AEROFAGICI%20vs%20ANGELS%20OF%20APRILIA%20-%20Campionato.mp4"
   },
   {
     "title": "Match 4 - CIAMBELLONI vs ANGELS OF APRILIA - Campionato",
     "filename": "Match 4 - CIAMBELLONI vs ANGELS OF APRILIA - Campionato.mp4",
-    "teamA": "CIAMBELLONI",
+    "teamA": "Match 4 - CIAMBELLONI",
     "teamB": "ANGELS OF APRILIA",
-    "matchLabel": "Match 4",
-    "phase": "Campionato",
+    "matchLabel": "Campionato",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%204%20-%20CIAMBELLONI%20vs%20ANGELS%20OF%20APRILIA%20-%20Campionato.mp4"
   },
-    {
+  {
     "title": "Match 3 - NSQ vs FC AEROFAGICI - Campionato",
     "filename": "Match 3 - NSQ vs FC AEROFAGICI - Campionato.mp4",
-    "teamA": "NSQ",
+    "teamA": "Match 3 - NSQ",
     "teamB": "FC AEROFAGICI",
-    "matchLabel": "Match 3",
-    "phase": "Campionato",
+    "matchLabel": "Campionato",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%203%20-%20NSQ%20vs%20FC%20AEROFAGICI%20-%20Campionato.mp4"
-  }, 
-      {
+  },
+  {
     "title": "Match 2 - NSQ vs ANGELS OF APRILIA - Campionato",
     "filename": "Match 2 - NSQ vs ANGELS OF APRILIA - Campionato.mp4",
-    "teamA": "NSQ",
+    "teamA": "Match 2 - NSQ",
     "teamB": "ANGELS OF APRILIA",
-    "matchLabel": "Match 2",
-    "phase": "Campionato",
+    "matchLabel": "Campionato",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%202%20-%20NSQ%20vs%20ANGELS%20OF%20APRILIA%20-%20Campionato.mp4"
   },
   {
     "title": "Match 1 - FC AEROFAGICI vs CIAMBELLONI - Campionato",
     "filename": "Match 1 - FC AEROFAGICI vs CIAMBELLONI - Campionato.mp4",
-    "teamA": "FC AEROFAGICI",
+    "teamA": "Match 1 - FC AEROFAGICI",
     "teamB": "CIAMBELLONI",
-    "matchLabel": "Match 1",
-    "phase": "Campionato",
+    "matchLabel": "Campionato",
+    "phase": "Partite",
     "url": "https://pub-09ef3723da454cfba3c9f84e9b9c04f1.r2.dev/Match%201%20-%20FC%20AEROFAGICI%20vs%20CIAMBELLONI%20-%20Campionato.mp4"
   }
 ]
